@@ -34,11 +34,12 @@ namespace Part_1_PROG
         private string[] howAreYouInfo= {"how are you", "I am good thanks for asking , and I am exited in helping you ", 
                                          " I am splended , hope i will be of great assistance to you"};
 
+        // The method StartBot() will be used to in the main class to run the bot  
         public  void StartBot()
         
         
         {
-            bool validName = false;
+            bool validName = false;// Will be used for the error handling 
             while (!validName)
 
             {
@@ -54,7 +55,7 @@ namespace Part_1_PROG
 
                 name = Console.ReadLine()?.Trim();
 
-                // Validation rules: Not empty, and contains only letters
+                // the if statement validates if the name enterd is not empty, should not have numbers and symboles 
                 if (string.IsNullOrWhiteSpace(name))
                 {
                     BotSpeak("Access Denied. Name cannot be empty.", ConsoleColor.Red);
@@ -70,7 +71,7 @@ namespace Part_1_PROG
             }
 
 
-            // 2. WELCOME INTERACTION
+            // This is the texted based welcome and greeting where the user will enter his/her name 
             Console.Clear();
             Console.ForegroundColor = ConsoleColor.Cyan;
             Console.WriteLine("**************************************************");
@@ -81,7 +82,8 @@ namespace Part_1_PROG
             BotSpeak("What question would you like ask to better your undersatnding in Cyber Security Awarness e.g What is Ransomware  .", ConsoleColor.Cyan);
 
 
-            // 3. CHAT LOOP
+            //  This is the logic that will be used to check if the user wants to continue or exit the program
+            // The if statements check for key words that match with the information within the arrays 
             bool active = true;
             while (active)
             {
@@ -135,11 +137,12 @@ namespace Part_1_PROG
                 }
                 else
                 {
+                    // This is the error message that is displayed if the information requested by the user is not available 
                     BotSpeak($"I'm sorry {name}, I do not have that type of information in my database.", ConsoleColor.Red);
                 }
             }
         }
-
+        // bot speak sets the color of the test while adding the delay of words when being displayed which simulates the feel of a chatbot responding 
         private void BotSpeak(string message, ConsoleColor color)
         {
             Console.ForegroundColor = color;
