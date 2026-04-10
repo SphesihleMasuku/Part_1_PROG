@@ -8,6 +8,7 @@ namespace Part_1_PROG
     {
 
         public static string Logo = @"
+
                                               .:*###-.                                              
                                               :######-                                              
                                               .######:                                              
@@ -51,7 +52,8 @@ namespace Part_1_PROG
                                               .######:                                              
                                               :######- 
                                               .-####-.                                           
-";
+
+" ;
     }
 }
 

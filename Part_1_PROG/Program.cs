@@ -10,6 +10,9 @@
 
             Console.WriteLine(ASCIILogo.Logo);
 
+            // 3. Start the chatbot interaction     
+            chatBot bot = new chatBot();
+            bot.StartBot();
 
         }
     }

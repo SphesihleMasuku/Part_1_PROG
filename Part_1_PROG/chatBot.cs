@@ -17,15 +17,20 @@ namespace Part_1_PROG
         private string[] phishingInfo = { "phishing", "It is a type of cyber attack where a criminal sends a deceptive message designed to trick you into revealing sensitive information, such as passwords, credit card numbers, or bank details",
                                           "These messages are crafted to look like they come from a trusted source—such as your bank, a popular streaming service like Netflix, or even a colleague—to create a false sense of legitimacy." };
 
-        private string[] malwareInfo   = {"malware", "", ""};
+        private string[] malwareInfo   = {"malware", "Think of it as a digital weapon or burglar  that works against your interests, usually without you realizing it is there.",
+                                          " Drive-by Downloads: Simply visiting a compromised website that automatically triggers a download in the background."};
 
-        private string[] socialEngineeringInfo = { "socialEngineering", "", ""};
+        private string[] socialEngineeringInfo = { "socialEngineering", "Social engineering is the psychological manipulation of people into performing actions or divulging confidential information. In the world of cybersecurity, it is often called human hacking because it focuses on exploitng human nature rather than technical flaws in software.",
+                                                    "This is a favor for a favor. An attacker might call random numbers at a company pretending to be technical support. Eventually, they find someone who actually has a technical problem. They fix the problem, and in exchange, the grateful employee gives them their login credentials or disables a security setting."};
 
-        private string[] manInTheMiddleInfo = { "", "", "" };
+        private string[] manInTheMiddleInfo = { "man in the middle", "what is man in the attack is like a digital version of an eavesdropper sitting between two people having a private conversation.",
+                                                "Instead of you connecting directly to a website or a friend, the attacker inserts themselves in the middle. They intercept the data coming from you, read it (or even change it), and then pass it along to the destination so that neither of you realizes anything is wrong." };
 
-        private string[] ransomwareInfo = { "ransomware", "", ""};
+        private string[] ransomwareInfo = { "ransomware", "Ransomware is a specific, high-pressure type of malware designed to lock you out of your own files or your entire computer system until you pay a sum of money to the attacker.",
+                                             "Think of it like a digital kidnapping: the attacker doesn't necessarily steal your data to sell it; they take it \"hostage\" because they know it is valuable to you."};
 
-        private string[] howAreYouInfo= {"how are you", "", ""};
+        private string[] howAreYouInfo= {"how are you", "I am good thanks for asking , and I am exited in helping you ", 
+                                         " I am splended , hope i will be of great assistance to you"};
 
         public  void StartBot()
         
@@ -35,9 +40,14 @@ namespace Part_1_PROG
             while (!validName)
 
             {
-                Console.ForegroundColor = ConsoleColor.Yellow;
-                Console.WriteLine("--------------------------------------------------");
-                Console.Write("[SYSTEM]: Please enter your Name : ");
+                Console.ForegroundColor = ConsoleColor.Cyan;
+                Console.WriteLine("**************************************************");
+                Console.Write(" WELCOME: Please enter your Name : ");
+                Console.WriteLine("                                                  ");
+                Console.WriteLine("**************************************************");
+                
+
+
                 Console.ResetColor();
 
                 name = Console.ReadLine()?.Trim();
@@ -66,7 +76,7 @@ namespace Part_1_PROG
             Console.WriteLine("**************************************************");
 
             BotSpeak($"Identity confirmed. Protocol initialized for {name}.", ConsoleColor.Green);
-            BotSpeak("Type 'Phishing', 'Malware', or 'Exit' to finish.", ConsoleColor.Gray);
+            BotSpeak("What question would you like ask to better your undersatnding in Cyber Security Awarness e.g What is Ransomware  .", ConsoleColor.Cyan);
 
 
             // 3. CHAT LOOP
