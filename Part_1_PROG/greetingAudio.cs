@@ -9,7 +9,8 @@ namespace Part_1_PROG
     {
 
         private SoundPlayer greeting;
-
+        // The method below will get the audio using its file name , load it and play the audio grreting 
+        // a try catch is included in the case that the audio file is not found the user will be notified 
         public void playOnce(string filename)
         {
             if (OperatingSystem.IsWindows())
