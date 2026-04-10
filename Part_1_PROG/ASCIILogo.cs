@@ -7,6 +7,8 @@ namespace Part_1_PROG
     public static  class ASCIILogo
     {
 
+        //The method below contains the logo that will dispay after the greeting 
+
         public static string Logo = @"
 
                                               .:*###-.                                              
