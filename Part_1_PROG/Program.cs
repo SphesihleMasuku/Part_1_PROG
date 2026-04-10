@@ -4,7 +4,9 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+           greetingAudio greetingAudio = new greetingAudio();
+
+            greetingAudio.playOnce("botGreeting.wav");
         }
     }
 }
