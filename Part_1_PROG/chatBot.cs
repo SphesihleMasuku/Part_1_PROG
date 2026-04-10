@@ -5,7 +5,7 @@ using System.Text;
 namespace Part_1_PROG
 {
     public  class chatBot
-    {
+    {   
         private string name;
         private bool howAreYouFirst = true;
         private bool phishingFirst = true;
@@ -14,6 +14,8 @@ namespace Part_1_PROG
         private bool manInTheMiddleFirst = true;
         private bool ransomwareFirst = true;
 
+        // Blow is the arrays that will store the information that will be used to answer the user , in a way it is almost like a database but within the code 
+        // Each of the arrays have 2 sets of information that will interchange if if the user wants more information regarding a spercific topic  
         private string[] phishingInfo = { "phishing", "It is a type of cyber attack where a criminal sends a deceptive message designed to trick you into revealing sensitive information, such as passwords, credit card numbers, or bank details",
                                           "These messages are crafted to look like they come from a trusted source—such as your bank, a popular streaming service like Netflix, or even a colleague—to create a false sense of legitimacy." };
 
