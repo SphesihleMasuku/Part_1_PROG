@@ -7,6 +7,8 @@
            greetingAudio greetingAudio = new greetingAudio();
 
             greetingAudio.playOnce("botGreeting.wav");
+
+            Console.WriteLine(ASCIILogo.Logo);
         }
     }
 }
