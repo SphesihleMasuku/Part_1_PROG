@@ -3,9 +3,11 @@
     internal class Program
     {
         static void Main(string[] args)
-        {
+        {   
+            //object for the greething for the audio 
            greetingAudio greetingAudio = new greetingAudio();
 
+            //audio being called 
             greetingAudio.playOnce("botGreeting.wav");
 
             Console.WriteLine(ASCIILogo.Logo);
